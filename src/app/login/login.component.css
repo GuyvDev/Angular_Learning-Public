@@ -1,0 +1,56 @@
+@media (max-height: 700px) {
+  header {
+    bottom: 0 !important;
+    top: auto !important;
+  }
+}
+
+@media (max-width: 999px) {
+  .container {
+    padding: 40px;
+    margin: 0;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1239px) {
+  .container {
+    padding: 40px;
+    margin: 0 40px;
+    width: 680px;
+  }
+}
+
+@media (min-width: 1240px) {
+  .container {
+    padding: 40px;
+    margin: 0 40px;
+    width: 680px;
+  }
+}
+
+.container {
+  min-height: 760px;
+  box-sizing: border-box;
+  height: 100%;
+  font-size: 12px;
+  line-height: 30px;
+  background: #fff;
+  position: relative;
+}
+
+header {
+  text-align: center;
+  color: #074843;
+
+  background-image: url('../../assets/code-logo.png');
+  background-repeat: no-repeat;
+
+  z-index: 9999;
+
+  box-sizing: border-box;
+}
+
+header h1 {
+  margin: 0;
+}

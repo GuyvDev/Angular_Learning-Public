@@ -1,0 +1,86 @@
+<div class="about-container">
+  <mat-card class="info-card">
+    <mat-card-header>
+      <mat-card-title>
+        <mat-icon>info</mat-icon>
+        Project Information
+      </mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="info-section">
+        <div class="info-item">
+          <span class="label">Name:</span>
+          <span class="value">{{ projectInfo.name }}</span>
+        </div>
+        <div class="info-item">
+          <span class="label">Title:</span>
+          <span class="value">{{ projectInfo.title }}</span>
+        </div>
+        <div class="info-item">
+          <span class="label">Subtitle:</span>
+          <span class="value">{{ projectInfo.subtitle }}</span>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <h3><mat-icon>fingerprint</mat-icon> Fingerprints</h3>
+        <div class="info-item">
+          <span class="label">Type:</span>
+          <span class="value">{{ projectInfo.type }}</span>
+        </div>
+        <div class="info-item">
+          <span class="label">MD5:</span>
+          <span class="value code">{{ projectInfo.md5 }}</span>
+        </div>
+        <div class="info-item">
+          <span class="label">SHA256:</span>
+          <span class="value code">{{ projectInfo.sha256 }}</span>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <h3><mat-icon>email</mat-icon> Contact</h3>
+        <div class="info-item">
+          <span class="label">Email:</span>
+          <span class="value">{{ projectInfo.email }}</span>
+        </div>
+      </div>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="skills-card">
+    <mat-card-header>
+      <mat-card-title>
+        <mat-icon>code</mat-icon>
+        Technologies & Skills
+      </mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <mat-chip-set>
+        @for (skill of skills; track skill) {
+          <mat-chip highlighted>{{ skill }}</mat-chip>
+        }
+      </mat-chip-set>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="faq-card">
+    <mat-card-header>
+      <mat-card-title>
+        <mat-icon>help</mat-icon>
+        Frequently Asked Questions
+      </mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      @for (item of projectInfo.faq; track item.question) {
+        <div class="faq-item">
+          <h4 class="question">
+            <mat-icon>question_answer</mat-icon>
+            {{ item.question }}
+          </h4>
+          <p class="answer">{{ item.answer }}</p>
+        </div>
+      }
+    </mat-card-content>
+  </mat-card>
+</div>

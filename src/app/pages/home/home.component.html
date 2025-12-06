@@ -1,0 +1,43 @@
+<div class="home-container">
+  <section class="hero">
+    <h1 class="hero-title">Welcome to Modern Angular</h1>
+    <p class="hero-subtitle">Built with passion using the latest Angular features</p>
+    <div class="hero-actions">
+      <button mat-raised-button color="primary" routerLink="/about">
+        <mat-icon>info</mat-icon>
+        Learn More
+      </button>
+      <button mat-raised-button routerLink="/login">
+        <mat-icon>login</mat-icon>
+        Get Started
+      </button>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2 class="section-title">Key Features</h2>
+    <div class="features-grid">
+      @for (feature of features; track feature.title) {
+        <mat-card class="feature-card">
+          <mat-card-content>
+            <mat-icon class="feature-icon">{{ feature.icon }}</mat-icon>
+            <h3>{{ feature.title }}</h3>
+            <p>{{ feature.description }}</p>
+          </mat-card-content>
+        </mat-card>
+      }
+    </div>
+  </section>
+
+  <section class="technologies">
+    <h2 class="section-title">Built With</h2>
+    <div class="tech-grid">
+      @for (tech of technologies; track tech.name) {
+        <div class="tech-card" [style.border-color]="tech.color">
+          <h3 [style.color]="tech.color">{{ tech.name }}</h3>
+          <span class="tech-version">v{{ tech.version }}</span>
+        </div>
+      }
+    </div>
+  </section>
+</div>

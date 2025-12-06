@@ -1,0 +1,74 @@
+@media (max-height: 700px) {
+  header {
+    bottom: 0 !important;
+    top: auto !important;
+  }
+}
+
+@media (max-width: 999px) {
+  header {
+    position: relative;
+    top: 20px;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-size: contain;
+  }
+  
+  header h1 {
+    padding-top: 40px;
+    padding-left: 260px;
+    font-size: 2em;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1239px) {
+  header {
+    position: fixed;
+    top: 100px;
+    left: 660px;
+    height: 100%;
+    padding: 0;
+    width: 340px;
+    background-position: left bottom;
+    background-size: 260px 333px;
+    margin: 0 auto -45px;
+  }
+  
+  header h1 {
+    padding-left: 120px;
+    font-size: 2em;
+  }
+}
+
+@media (min-width: 1240px) {
+  header {
+    position: fixed;
+    top: 290px;
+    left: 640px;
+    height: 460px;
+    padding: 0px 0 0 270px;
+    width: 610px;
+    background-size: contain;
+  }
+  
+  header h1 {
+    font-size: 3em;
+  }
+}
+
+header {
+  text-align: center;
+  color: #074843;
+
+  background-image: url('../../assets/code-logo.png');
+  background-repeat: no-repeat;
+
+  z-index: 9999;
+
+  box-sizing: border-box;
+}
+
+header h1 {
+  margin: 0;
+}

@@ -1,0 +1,43 @@
+@media (max-width: 999px) {
+  .container {
+    padding: 40px;
+    margin: 0;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1239px) {
+  .container {
+    padding: 40px;
+    margin: 0 40px;
+    width: 680px;
+  }
+}
+
+@media (min-width: 1240px) {
+  .container {
+    padding: 40px;
+    margin: 0 40px;
+    width: 680px;
+  }
+}
+
+.container {
+  min-height: 760px;
+  box-sizing: border-box;
+  height: 100%;
+  font-size: 12px;
+  line-height: 30px;
+  background: #fff;
+  position: relative;
+}
+
+pre {
+  display: block;
+  font-family: "Lucida Console", Monaco, monospace;
+  height: 100%;
+}
+
+.value {
+  color: #000;
+}

@@ -1,0 +1,41 @@
+.sitename {
+  font-size: 15px;
+}
+
+div {
+  overflow: inherit;
+}
+
+.container-sidebar {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+a {
+  text-decoration: none;
+  font-size: 14px;
+  color: inherit;
+}
+
+button {
+  font-size: 14px;
+  min-width: min-content;
+}
+
+.example-icon {
+  padding: 0 14px;
+}
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+.example-container {
+  flex: 1 0 auto;
+}
