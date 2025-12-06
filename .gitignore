@@ -42,4 +42,4 @@ testem.log
 Thumbs.db
 
 # Old project screenshots
-/old-project-screenshots
+/old-project-screenshots/not-include
